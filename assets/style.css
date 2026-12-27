@@ -49,3 +49,16 @@ html[lang="en"] .zh{display:none!important}html[lang="zh-CN"] .en{display:none!i
 @media(max-width:1050px) and (min-width:681px){.main-nav{gap:12px}.main-nav>a{font-size:14px}.header-logo{height:26px}}
 @media(max-width:860px) and (min-width:681px){.main-nav{gap:9px}.main-nav>a{font-size:12.5px}.header-logo{height:20px}}
 @media(max-width:680px){.main-nav>a{font-size:16px}.hero2 .hero-meta{font-size:15px}.news-list li{grid-template-columns:1fr;font-size:15px}}
+/* Hero school name */
+.hero2-eyebrow{font-size:19px;letter-spacing:1.5px}
+/* Team: director and members in two equal columns */
+.people-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.people-layout .pi-card{gap:22px;padding:28px;margin:0}.people-layout .pi-photo{flex:0 0 160px;width:160px;height:205px}.people-layout .pi-info{min-width:0}
+.member-groups{background:var(--pale);padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;align-content:start}
+.member-group h4{margin:0 0 4px;padding-bottom:9px;border-bottom:2px solid var(--orange);font-size:16px;color:var(--navy)}.member-group ul{list-style:none;margin:0;padding:0}
+.member-group a{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #dce3eb;font-size:16px;font-weight:600}.member-group a:hover{color:#d78228}.member-group i{font-style:normal;color:#d88b37}
+.member-groups .team-note{grid-column:1/-1;margin:0;font-size:13px}
+.member-page{min-height:70vh}.member-card{max-width:760px}.member-card h3{font-size:17px;color:var(--navy);margin:32px 0 8px}
+@media(max-width:980px){.people-layout{grid-template-columns:1fr}}
+@media(max-width:680px){.hero2-eyebrow{font-size:14px;letter-spacing:.5px}.people-layout .pi-card{display:block;padding:22px}.people-layout .pi-photo{width:100%;height:300px;margin-bottom:20px}}
+@media(max-width:420px){.member-groups{grid-template-columns:1fr}}
