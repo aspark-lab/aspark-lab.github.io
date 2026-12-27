@@ -1,76 +1,23 @@
-# aSPARK Lab Website
+# aSPARK Lab 网站（空天与泛在智能实验室）
 
-A responsive bilingual (English / Chinese) static website for **aSPARK Lab — Aerospace and Pervasive AI Research Lab**.
+纯静态网页，中英文切换（默认英文，`?lang=zh` 直接打开中文版）。
 
-## Files
+## 部署
+1. 使用 `aspark-lab` 组织下的公开仓库 `aspark-lab.github.io`（该仓库目前已有一版网站）。
+2. 解压后，把**全部内容**上传到仓库根目录，覆盖同名文件。`.nojekyll` 是隐藏文件，漏传不影响本站显示。
+3. 打开 Settings → Pages，选择 Deploy from a branch → `main` / `(root)`。
+4. 几分钟后访问 https://aspark-lab.github.io/
 
-- `index.html` — website content and page structure
-- `assets/style.css` — responsive visual design
-- `assets/script.js` — language switcher and mobile navigation
-- `assets/favicon.svg` — browser icon
+若没有该组织的权限，可在自己的账号下新建 `<用户名>.github.io` 仓库。
 
-## 1. Create the GitHub repository
+## 日常更新
+- 所有内容都在 `index.html`。`class="en"` 是英文，`class="zh"` 是中文，请成对修改。
+- 新闻：在 `<ul class="news-list">` 顶部添加一条 `<li>`。
+- 论文：在对应年份的 `<ol>` 中添加 `<li>`，并更新年份和总数。
+- 照片在 `assets/img/`。
+- 论文 PDF 链接指向 yangece.github.io，该站点调整路径时需同步修改。
 
-1. Sign in to GitHub and create an organization named **`aspark-lab`** (if it is available).
-2. Under that organization, create a **public** repository named exactly:
-   `aspark-lab.github.io`
-3. Upload all files and folders in this package to the **root** of that repository.
-4. Commit the files to the `main` branch.
-
-The expected repository structure is:
-
-```text
-aspark-lab.github.io/
-├── index.html
-├── README.md
-└── assets/
-    ├── favicon.svg
-    ├── script.js
-    └── style.css
-```
-
-## 2. Enable GitHub Pages
-
-For an organization user site, GitHub Pages normally publishes the repository automatically after creation. Check:
-
-`Repository → Settings → Pages`
-
-If a publishing source is requested, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-
-Your website address will be:
-
-**https://aspark-lab.github.io/**
-
-It may take a few minutes for the first deployment.
-
-## 3. Customize before public launch
-
-Please review these items in `index.html` and `assets/script.js`:
-
-- Replace `aspark-lab@outlook.com` with the lab's official contact email in both the `mailto:` links and visible note.
-- Replace the generic “Lab Director” label with the preferred public-facing PI name, if desired.
-- Add approved PI portrait, student names, member photos, publication list, project details, and news.
-- Review project titles and institutional naming before publication.
-- Add the official HIT Shenzhen / school logo only if institutional branding rules permit it.
-
-The current team section intentionally uses role categories rather than invented member names. Publication and news sections are marked as being updated.
-
-## 4. Updating content
-
-Edit the corresponding text in `index.html` and the matching translation entries in `assets/script.js`. Keep the same `data-i18n` keys in both languages.
-
-For a quick update, edit files directly on GitHub:
-`Repository → select file → Edit (pencil) → Commit changes`.
-
-## 5. Optional custom domain
-
-You can later purchase a domain such as `aspark-lab.org` and connect it in:
-`Repository → Settings → Pages → Custom domain`.
-
-Follow GitHub's current DNS instructions for the domain registrar. Do not create a `CNAME` file until the custom domain is actually configured.
-
-## Notes
-
-- This is a static site: no server, database, or paid hosting is required.
-- Google Fonts are loaded from Google Fonts. If access is unreliable for some visitors, remove the `@import` line at the top of `assets/style.css`; the site will fall back to system fonts.
-- The sample contact email is a placeholder and must be replaced before launch.
+## 发布前请核对
+- 三个科研项目条目沿用原 aspark-lab.github.io 页面，未在两个个人主页上找到出处。
+- 学院英文名采用哈工大英文主页的 "School of Aerospace Science"。
+- 联系邮箱使用 yang.zhao@hit.edu.cn。
